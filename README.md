@@ -1,0 +1,2 @@
+# ajarisi
+VPS-github server
